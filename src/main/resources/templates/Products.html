@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodFrenzy</title>
+    <link rel="icon" type="image/x-icon" href="./Images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="" th:href="@{/css/Navigation.css}" />
+    <link rel="stylesheet" href="" th:href="@{css/Products.css}" />
+</head>
+
+<body>
+<nav th:replace="~{Navigation::navbar()}"></nav>
+<div id="main-container">
+    <div id="biryani">
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/biryani/Biryani_of_Hyderabadi.jpg" alt="Grilled Chicken">
+            <p class="item-name">Grilled Chicken</p>
+            <p class="item-price">Price: $12.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.2</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/paneer/paneer-butter-masala.jpg" alt="Cheeseburger">
+            <p class="item-name">Classic Cheeseburger</p>
+            <p class="item-price">Price: $9.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.4</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/chicken/Afgani-chicken-curry.jpg" alt="Beef Steak">
+            <p class="item-name">Beef Steak</p>
+            <p class="item-price">Price: $18.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★5.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/chicken/butter-chicken.jpg" alt="BBQ Ribs">
+            <p class="item-name">BBQ Ribs</p>
+            <p class="item-price">Price: $15.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/north-india-food/Laccha-Paratha.jpg" alt="Garlic Bread">
+            <p class="item-name">Garlic Bread</p>
+            <p class="item-price">Price: $3.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★5.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/chicken/Matka-Chicken.jpg" alt="Roast Chicken">
+            <p class="item-name">Roast Chicken</p>
+            <p class="item-price">Price: $13.49</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/chicken/Tandoori-chicken-tikka.jpg" alt="Chicken Wings">
+            <p class="item-name">Spicy Chicken Wings</p>
+            <p class="item-price">Price: $8.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.3</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/north-india-food/Honey-Chilli-Potato.jpg" alt="French Fries">
+            <p class="item-name">Loaded French Fries</p>
+            <p class="item-price">Price: $5.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.6</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/north-india-food/chola-bhatura.jpg" alt="Pasta Alfredo">
+            <p class="item-name">Pasta Alfredo</p>
+            <p class="item-price">Price: $10.49</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.2</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/north-india-food/Gulab Jamun.jpg" alt="Chocolate Cake">
+            <p class="item-name">Chocolate Lava Cake</p>
+            <p class="item-price">Price: $4.49</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★4.5</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/chinese/chowmein.jpg" alt="Spaghetti Bolognese">
+            <p class="item-name">Spaghetti Bolognese</p>
+            <p class="item-price">Price: $11.99</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+        <div class="item-card">
+            <div class="card-top">
+                <i class="fa fa-star" id="rating">★5.0</i>
+                <i class="fa fa-heart-o add-to-cart"></i>
+            </div>
+            <img src="./Images/paneer/paneer-do-pyaza.jpg" alt="Caesar Salad">
+            <p class="item-name">Caesar Salad</p>
+            <p class="item-price">Price: $7.49</p>
+            <a href="/login" id="buy">Buy Now</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    document.getElementById("buy").addEventListener("click", function (event) {
+        event.preventDefault();
+        alert("Please Login as a User to buy Products");
+    });
+</script>
+</body>
+
+</html>
